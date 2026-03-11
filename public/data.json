@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Loft in Mitte",
+    "city": "Berlin",
+    "address": "Torstraße 45",
+    "price": 485000,
+    "rooms": 3,
+    "area": 92,
+    "type": "Apartment",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400"
+  },
+  {
+    "id": 2,
+    "title": "Altbau Charm in Prenzlauer Berg",
+    "city": "Berlin",
+    "address": "Kastanienallee 12",
+    "price": 620000,
+    "rooms": 4,
+    "area": 115,
+    "type": "Apartment",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400"
+  },
+  {
+    "id": 3,
+    "title": "Penthouse with Elbe View",
+    "city": "Hamburg",
+    "address": "Hafencity Überseeallee 8",
+    "price": 1250000,
+    "rooms": 5,
+    "area": 180,
+    "type": "Penthouse",
+    "available": false,
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400"
+  },
+  {
+    "id": 4,
+    "title": "Family Home in Blankenese",
+    "city": "Hamburg",
+    "address": "Elbchaussee 231",
+    "price": 890000,
+    "rooms": 6,
+    "area": 210,
+    "type": "House",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400"
+  },
+  {
+    "id": 5,
+    "title": "Studio near Marienplatz",
+    "city": "Munich",
+    "address": "Sendlinger Straße 3",
+    "price": 345000,
+    "rooms": 1,
+    "area": 38,
+    "type": "Studio",
+    "available": false,
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400"
+  }
+]
